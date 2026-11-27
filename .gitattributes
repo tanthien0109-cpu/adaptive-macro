@@ -1,0 +1,15 @@
+# Normalize text line endings for cross-platform collaboration
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+
+# Binary assets and archives
+*.tflite binary
+*.lite binary
+*.png binary
+*.webp binary
+*.jar binary
+*.keystore binary
+*.jks binary

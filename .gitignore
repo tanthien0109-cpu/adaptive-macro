@@ -1,0 +1,38 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+*.hprof
+.cxx/
+
+# Android Studio / VS Code / IntelliJ IDEA
+.idea/
+.vscode/
+*.iml
+captures/
+.navigation/
+
+# Release / build binaries & signing secrets
+*.apk
+*.ap_
+*.aab
+*.jks
+*.keystore
+keystore.properties
+dist/
+
+# Keep bundled on-device TFLite model tracked in Git (~3.93 MiB)
+!app/src/main/assets/*.tflite
+
+# Local automation, deployment metadata & OS junk
+fastlane/
+.ccg/
+.context/
+graphify-out/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
